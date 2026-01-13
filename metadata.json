@@ -1,0 +1,5 @@
+{
+  "name": "Are You OK?",
+  "description": "A safety check-in application for solo dwellers that automatically notifies emergency contacts if a scheduled check-in is missed.",
+  "requestFramePermissions": []
+}
